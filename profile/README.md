@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/visoftlabs/.github/main/profile/visoftlabs-dark.svg">
+  <img alt="Paweł Nowak's R&D: zero-knowledge proofs over bank data, Lean-verified Rust, privacy-preserving LLM gateway" src="https://raw.githubusercontent.com/visoftlabs/.github/main/profile/visoftlabs-light.svg">
+</picture>
+
 ### Personal R&D
 
 **PayMoney**
@@ -13,6 +18,8 @@
 
 ### Forks
 
-- [github.com/visoftlabs/mpz2/tree/feat/paymoney](https://github.com/visoftlabs/mpz2/tree/feat/paymoney): Poseidon2-KoalaBear permutation as a Boolean circuit, with its byte hash.
-- [github.com/visoftlabs/tlsn/tree/feat/paymoney](https://github.com/visoftlabs/tlsn/tree/feat/paymoney): Hash algorithm 128: TLSNotary commitments with Poseidon2-KoalaBear, on the mpz2 circuit.
-- [github.com/visoftlabs/Plonky3-recursion/tree/feat/paymoney](https://github.com/visoftlabs/Plonky3-recursion/tree/feat/paymoney): Exposes CommonDataTargets::preprocessed_commitment for PayMoney's proof aggregation.
+| Repository | Branch | Change |
+| --- | --- | --- |
+| [visoftlabs/mpz2](https://github.com/visoftlabs/mpz2/tree/feat/paymoney) | `feat/paymoney` | Poseidon2-KoalaBear permutation as a Boolean circuit, with its byte hash. |
+| [visoftlabs/tlsn](https://github.com/visoftlabs/tlsn/tree/feat/paymoney) | `feat/paymoney` | Hash algorithm 128: TLSNotary commitments with Poseidon2-KoalaBear, on the mpz2 circuit. |
+| [visoftlabs/Plonky3-recursion](https://github.com/visoftlabs/Plonky3-recursion/tree/feat/paymoney) | `feat/paymoney` | Exposes CommonDataTargets::preprocessed_commitment for PayMoney's proof aggregation. |
